@@ -1,6 +1,6 @@
 # Table of Contents
 
-- [Week 1: Computer Systems & Applications](Getcomputerinfo.png)
+- [Week 1: Computer Systems & Applications](images/Getcomputerinfo.png)
 - [Week 2: Computer Networks]
 - [Week 3: Network Technologies]
 - [Week 4: Internetworking]
