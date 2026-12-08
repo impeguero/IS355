@@ -95,7 +95,7 @@ nslookup www.lmu.edu
 
 ### DNS Resolution Diagram
 
-![DNS Resolution Diagram](images/Tut5task4.webp)
+![DNS Resolution Diagram](images/Tut5task4.png)
 
 The diagram above illustrates the DNS resolution process when a user enters www.lmu.edu into a web browser.
 
