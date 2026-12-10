@@ -439,7 +439,7 @@ The proposed network includes:
 
 ### Current Network Design
 
-![Fitness Center Network Design](images/FitnessNetwork.png)
+![Fitness Center Network Design](images/Draft.png)
 
 ### Applying This Week's Tutorial
 
