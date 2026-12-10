@@ -27,7 +27,7 @@ PowerShell returned the following error:
 "A positional parameter cannot be found that accepts
 argument 'Show-WiFiState'."
 
-![PowerShell Command Error](Tut6Task1CommandError.png)
+![PowerShell Command Error](images/Tut6Task1CommandError.png)
 
 This error occurred because PowerShell interpreted the
 additional commands as arguments for Install-Module
@@ -45,7 +45,7 @@ Install-Module WiFiTools
 However, I received another error stating that
 administrator rights were required to install the module.
 
-![PowerShell Administrator Error](Tut6Task1Error2.png)
+![PowerShell Administrator Error](images/Tut6Task1Error2.png)
 
 Since I was using Loyola's virtual desktop, I did not
 have the administrator permissions required to install
@@ -63,7 +63,7 @@ Install-Module WiFiTools -Scope CurrentUser
 PowerShell then displayed a warning about installing
 the module from an untrusted repository called PSGallery.
 
-![PowerShell Repository Warning](Tut6Task1Install.png)
+![PowerShell Repository Warning](images/Tut6Task1Install.png)
 
 After experiencing these difficulties, I decided to
 use the alternative Mac method provided in the tutorial
@@ -77,7 +77,7 @@ connection.
 
 I was connected to Loyola's HoundNet_Guest network.
 
-![Mac Wi-Fi Details](Tut6Task1Mac.png)
+![Mac Wi-Fi Details](images/Tut6Task1Mac.png)
 
 ### Access Point Information
 
@@ -108,7 +108,7 @@ I used the Wireless Diagnostics Scan feature on my
 Mac to identify additional wireless access points
 nearby.
 
-![Wireless Access Point Scan](Tut6Task1Scan.png)
+![Wireless Access Point Scan](images/Tut6Task1Scan.png)
 
 The scan detected a total of 72 wireless network entries.
 
@@ -191,7 +191,7 @@ https://www.tp-link.com/au/support/emulator/
 
 ### Router Status
 
-![Router Status](Tut6Task2Status.png)
+![Router Status](images/Tut6Task2Status.png)
 
 The router supports both 2.4 GHz and 5 GHz frequency
 bands. Its local IP address is 192.168.0.1, and DHCP
@@ -217,7 +217,7 @@ of requiring each device to be configured manually.
 
 ### Wireless Settings
 
-![Wireless Settings](Tut6Task2Wireless.png)
+![Wireless Settings](images/Tut6Task2Wireless.png)
 
 The wireless network was configured with the SSID
 TP-Link_593D, automatic channel selection, automatic
@@ -291,7 +291,7 @@ between access points.
 
 ### Guest Network Settings
 
-![Guest Network Settings](Tut6Task2Guest.png)
+![Guest Network Settings](images/Tut6Task2Guest.png)
 
 The guest network settings allow the administrator
 to create a separate wireless network for visitors.
@@ -333,7 +333,7 @@ and internal devices.
 
 ### Security Settings
 
-![Security Settings](Tut6Task2Security.png)
+![Security Settings](images/Tut6Task2Security.png)
 
 The security section included several settings
 designed to protect the network against unwanted
@@ -439,7 +439,7 @@ The proposed network includes:
 
 ### Current Network Design
 
-![Fitness Center Network Design](FitnessNetwork.png)
+![Fitness Center Network Design](images/FitnessNetwork.png)
 
 ### Applying This Week's Tutorial
 
