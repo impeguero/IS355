@@ -3,134 +3,131 @@
 
 ## Task 1: CIA Protections
 
-For my project, I am designing a network for a fitness center. The fitness center uses several devices and systems to manage memberships, process payments, provide internet access, and maintain the security of the facility. The CIA Triad consists of confidentiality, integrity, and availability. Each of these protections is important for keeping the fitness center's network secure and operational.
+For my project, I am designing a network for a fitness center. The fitness center has several devices and systems that need to be protected to keep members' information safe and allow the business to operate properly.
 
 ### Asset 1: Local Membership Server
 
-- **Confidentiality:** Members' personal information, including names, contact information, and membership records, should only be accessible to authorized employees.
-- **Integrity:** Membership information and class bookings should not be changed or deleted without authorization.
-- **Availability:** Employees need access to the server during business hours to manage memberships and class reservations.
+- **Confidentiality:** Members' names, contact information, and membership records should only be accessible to authorized employees.
+- **Integrity:** Membership records and class bookings should not be changed or deleted without permission.
+- **Availability:** Employees need to access this information throughout the day to manage memberships and class bookings.
 
 ### Asset 2: Reception Computers
 
-- **Confidentiality:** Unauthorized individuals should not be able to access employee accounts or customer information.
-- **Integrity:** Information entered by reception employees should remain accurate and protected from unauthorized changes.
-- **Availability:** The computers need to be operational so employees can check in members, register new customers, and manage memberships.
+- **Confidentiality:** Members and other unauthorized individuals should not have access to information stored on the computers.
+- **Integrity:** Information entered by employees should remain accurate.
+- **Availability:** Employees need the computers to check in members, register new customers, and complete their daily tasks.
 
 ### Asset 3: Security Cameras
 
-- **Confidentiality:** Only authorized employees should be able to view security camera footage to protect the privacy of members.
-- **Integrity:** Security footage should not be altered or deleted because it may be needed as evidence.
-- **Availability:** Cameras should remain operational to monitor the fitness center and record suspicious activity.
+- **Confidentiality:** Only authorized employees should be able to view the camera footage.
+- **Integrity:** Camera footage should not be edited or deleted without permission.
+- **Availability:** If the cameras stop working, there may not be any footage available if a crime or accident occurs.
 
 ### Asset 4: Network Video Recorder (NVR)
 
-- **Confidentiality:** Stored video recordings should only be accessible to authorized personnel.
-- **Integrity:** Recordings should remain accurate and protected from unauthorized modifications.
-- **Availability:** Employees should be able to retrieve recordings when investigating an incident.
+- **Confidentiality:** Recorded footage should be kept private.
+- **Integrity:** Recordings should not be altered because they may be needed as evidence.
+- **Availability:** Employees should be able to access previous recordings when needed.
 
 ### Asset 5: Keycard Entry System
 
-- **Confidentiality:** Members' keycard information should be protected from unauthorized access.
-- **Integrity:** Membership access permissions should not be changed without authorization.
-- **Availability:** The keycard system must remain operational so authorized members can enter the fitness center.
+- **Confidentiality:** Members' keycard information should be protected.
+- **Integrity:** Unauthorized individuals should not be able to change membership access permissions.
+- **Availability:** The system needs to work so members can enter the fitness center.
 
 ### Asset 6: Staff Wi-Fi
 
-- **Confidentiality:** Information transmitted through the staff network should be protected from guests and unauthorized individuals.
-- **Integrity:** Network settings should not be modified by unauthorized users.
-- **Availability:** Employees need a reliable internet connection to complete their daily responsibilities.
+- **Confidentiality:** Guests should not be able to access private information shared through the staff network.
+- **Integrity:** Unauthorized users should not be able to change network settings.
+- **Availability:** Employees need internet access to complete their daily tasks.
 
 ### Asset 7: Guest Wi-Fi
 
-- **Confidentiality:** Guest network traffic should be separated from the private staff network to protect sensitive business information.
-- **Integrity:** Guests should not be able to modify network settings.
-- **Availability:** Members should have access to a reliable internet connection while using the fitness center.
+- **Confidentiality:** The guest network should be separate from the staff network to protect private business information.
+- **Integrity:** Guests should not be able to change the network settings.
+- **Availability:** Members should be able to connect to the internet while using the fitness center.
 
 ### Asset 8: Cloud Payment System
 
-- **Confidentiality:** Customers' payment and financial information should be protected.
-- **Integrity:** Payment amounts and transaction records should remain accurate to prevent fraud and incorrect charges.
-- **Availability:** Employees need access to the payment system to process membership fees and other purchases.
+- **Confidentiality:** Customers' payment information should be kept private.
+- **Integrity:** Payment amounts should not be changed because this could result in incorrect charges.
+- **Availability:** Employees need access to the payment system to process membership fees and purchases.
 
 ### Asset 9: Router and Firewall
 
-- **Confidentiality:** Administrative passwords and network configurations should only be accessible to authorized personnel.
-- **Integrity:** Firewall rules and router settings should not be changed without permission.
-- **Availability:** The router and firewall must remain operational to provide network connectivity and protection.
+- **Confidentiality:** Administrative passwords and network settings should be protected.
+- **Integrity:** Unauthorized individuals should not be able to change firewall rules.
+- **Availability:** If the router or firewall stops working, the fitness center could lose internet access or network protection.
 
 ### Asset 10: Network Switch
 
-- **Confidentiality:** Administrative access to the switch should be restricted.
-- **Integrity:** VLAN configurations should be protected to prevent unauthorized access between different sections of the network.
-- **Availability:** The switch must remain operational because it connects multiple devices throughout the fitness center.
+- **Confidentiality:** Only authorized individuals should have administrative access.
+- **Integrity:** VLAN settings should not be changed without permission.
+- **Availability:** The switch needs to work because it connects the different devices throughout the fitness center.
 
 ### Asset 11: Backup Storage
 
-- **Confidentiality:** Backup copies of membership records and other sensitive information should be protected.
-- **Integrity:** Backup files should remain accurate and free from unauthorized changes.
-- **Availability:** Backups should be accessible if the original data is lost, damaged, or affected by a cyberattack.
+- **Confidentiality:** Backup files may contain private membership information that needs to be protected.
+- **Integrity:** Backup files should not be changed or damaged.
+- **Availability:** Employees need to be able to recover information if the original files are lost.
 
 ---
 
 ## Task 2: Threat Sources and Motivation
 
-The fitness center could be targeted by several types of attackers. Each attacker may have a different motivation depending on the information or resources they want to access.
-
 ### Threat Source 1: Cybercriminal
 
-- **Motivation:** To steal customers' personal or financial information for financial gain. A cybercriminal may also use ransomware to demand money from the fitness center.
+- **Motivation:** To steal members' personal or financial information for money. They may also try to hold the fitness center's data for ransom.
 
-### Threat Source 2: Disgruntled Employee
+### Threat Source 2: Unhappy Employee
 
-- **Motivation:** To seek revenge against the fitness center by deleting membership records, changing employee information, or disrupting business operations.
+- **Motivation:** To get revenge on the fitness center by deleting information, changing records, or disrupting the network.
 
-### Threat Source 3: Unauthorized Gym Member
+### Threat Source 3: Gym Member
 
-- **Motivation:** To gain access to the fitness center without paying membership fees or to access services that are not included in their membership.
+- **Motivation:** To gain access to the fitness center without paying or to change their membership status without permission.
 
-### Threat Source 4: Neighbor or Nearby Individual
+### Threat Source 4: Neighbor
 
-- **Motivation:** To gain free internet access by connecting to the fitness center's wireless network without permission.
+- **Motivation:** To connect to the fitness center's Wi-Fi for free without being a member.
 
 ### Threat Source 5: Competitor
 
-- **Motivation:** To obtain confidential business information, such as membership records, pricing information, or customer contact information, to gain a competitive advantage.
+- **Motivation:** To gain access to customer information, membership prices, or other private business information that could benefit their own business.
 
 ### Threat Source 6: Inexperienced Hacker
 
-- **Motivation:** To practice hacking skills, experiment with network vulnerabilities, or gain recognition without necessarily having a financial motivation.
+- **Motivation:** To test their hacking skills or see if they can gain access to the network out of curiosity.
 
 ### Threat Source 7: Former Employee
 
-- **Motivation:** To access confidential information or disrupt business operations using an account that was not properly disabled after leaving the company.
+- **Motivation:** To access private information or cause problems for the business, especially if their employee account was never disabled.
 
 ### Threat Source 8: Physical Intruder
 
-- **Motivation:** To steal equipment, gain unauthorized access to restricted areas, or interfere with the security cameras and keycard entry system.
+- **Motivation:** To steal equipment or gain access to restricted areas of the fitness center.
 
 ---
 
 ## Task 3: Explore Vulnerabilities
 
-The National Vulnerability Database (NVD) provides information about publicly disclosed cybersecurity vulnerabilities. Each vulnerability is assigned a Common Vulnerabilities and Exposures (CVE) identification number. The Common Vulnerability Scoring System (CVSS) measures the severity of a vulnerability, while the Common Weakness Enumeration (CWE) identifies the type of weakness responsible for the vulnerability.
+For this task, I selected three vulnerabilities from the National Vulnerability Database (NVD). Each vulnerability has a different severity level: Critical, High, and Medium.
 
-The following three vulnerabilities were published within the past 12 months.
-
-### Vulnerability 1: Critical Severity
+### Vulnerability 1: Critical
 
 - **CVE ID:** CVE-2026-76486
 - **Date Published:** October 7, 2026
-- **CVSS Version 3.1 Score:** 9.8
+- **CVSS Version:** 3.1
+- **CVSS Score:** 9.8
 - **Severity:** Critical
 - **Company:** Cisco Systems, Inc.
-- **Affected Product:** Cisco NX-OS Software
+- **Product:** Cisco NX-OS Software
 - **CWE ID:** CWE-121
 - **CWE Name:** Stack-based Buffer Overflow
 
 #### CVE Description
 
-A vulnerability in a network monitoring feature of Cisco NX-OS could allow an unauthorized remote attacker to run code with administrative privileges or interrupt the operation of an affected network device.
+A weakness in a network monitoring feature of Cisco NX-OS could allow an attacker to gain control of an affected device or cause it to stop working.
 
 #### Impact on the CIA Triad
 
@@ -142,21 +139,20 @@ A vulnerability in a network monitoring feature of Cisco NX-OS could allow an un
 
 #### Product Description
 
-Cisco NX-OS is an operating system used on Cisco networking equipment. It helps organizations manage network switches, network traffic, and communication between devices.
+Cisco NX-OS is an operating system used on Cisco networking equipment, including network switches. It helps manage communication between devices on a network.
 
 #### Simple Explanation
 
-This vulnerability occurs because the software does not properly check certain incoming network data. This can cause problems with how the device handles memory. An attacker could potentially gain control of the affected device or cause it to stop functioning.
+From my understanding, this vulnerability happens because the software does not properly check certain incoming data. This can cause problems with the device's memory and potentially allow an attacker to control the device.
 
-This type of vulnerability is concerning for my fitness center because network switches are responsible for connecting several important devices. If a switch stopped working, employees could lose access to the membership server and other network resources.
+This could be a serious issue for a business because if its networking equipment stops working, employees may lose access to important systems.
 
-#### Detection and Mitigation Techniques
+#### Detection and Mitigation
 
-- Install security updates provided by Cisco.
-- Review installed software versions to determine whether devices are affected.
-- Monitor network devices for unexpected crashes or restarts.
-- Restrict unnecessary access to network infrastructure.
-- Disable unnecessary network features when appropriate.
+- Check whether the device is running an affected software version.
+- Install the recommended security updates from Cisco.
+- Monitor the device for unusual activity or unexpected crashes.
+- Limit unnecessary access to networking equipment.
 
 #### Sources
 
@@ -166,78 +162,72 @@ This type of vulnerability is concerning for my fitness center because network s
 
 ---
 
-### Vulnerability 2: High Severity
+### Vulnerability 2: High
 
-- **CVE ID:** CVE-2026-13425
-- **Date Published:** July 29, 2026
-- **CVSS Version 3.1 Score:** 7.2
+- **CVE ID:** CVE-2026-10026
+- **Date Published:** October 2, 2026
+- **CVSS Version:** 3.1
+- **CVSS Score:** 7.2
 - **Severity:** High
-- **Developer:** code4life
-- **Affected Product:** Database for CF7 WordPress Plugin
-- **Affected Versions:** 1.2.6 and earlier
-- **CWE ID:** CWE-79
-- **CWE Name:** Improper Neutralization of Input During Web Page Generation (Cross-site Scripting)
+- **Vendor:** CTX
+- **Product:** CTX Feed Pro
+- **Affected Versions:** 7.6.12 and earlier
+- **CWE ID:** CWE-94
+- **CWE Name:** Improper Control of Generation of Code (Code Injection)
 
 #### CVE Description
 
-The Database for CF7 plugin contains a stored cross-site scripting vulnerability caused by inadequate validation and handling of information submitted through website forms.
+The CTX Feed Pro WordPress plugin has a code injection vulnerability that could allow someone with administrator access to run unauthorized code on the server.
 
 #### Impact on the CIA Triad
 
 | Protection | Impact |
 |---|---|
-| Confidentiality | Low |
-| Integrity | Low |
-| Availability | None |
+| Confidentiality | High |
+| Integrity | High |
+| Availability | High |
 
 #### Product Description
 
-Database for CF7 is a WordPress plugin that stores information submitted through Contact Form 7. Businesses can use it to keep records of customer inquiries and other information submitted through online forms.
+CTX Feed Pro is a WordPress plugin that helps online businesses organize and share product information with different shopping and marketing platforms.
 
 #### Simple Explanation
 
-The plugin does not properly check certain information entered into website forms. As a result, harmful scripts could be stored by the website and run when someone views the affected content.
+The plugin does not properly check some of the information entered into its settings. Someone with administrator access could take advantage of this weakness to run harmful code.
 
-For my fitness center, this type of vulnerability could become a concern if the business used a WordPress website to collect membership inquiries or customer contact information.
+This could put information stored on the website at risk or cause problems with how the website operates.
 
-#### Detection and Mitigation Techniques
+#### Detection and Mitigation
 
-- Check whether the website uses an affected version of the plugin.
-- Install a corrected version when available.
-- Remove or disable the plugin if a security update is unavailable.
-- Monitor website form submissions for suspicious content.
-- Properly validate user input and safely display stored information.
+- Check which version of the plugin is installed.
+- Update the plugin to a version that fixes the vulnerability when available.
+- Remove or disable the plugin if a fix is not available.
+- Limit the number of users with administrator access.
+- Monitor the website for unusual activity.
 
 #### Sources
 
-- [NIST NVD - CVE-2026-13425](https://nvd.nist.gov/vuln/detail/CVE-2026-13425)
-- [CWE-79](https://cwe.mitre.org/data/definitions/79.html)
-- [Wordfence Vulnerability Advisory](https://www.wordfence.com/threat-intel/vulnerabilities/id/07fda92e-a085-42c7-a16d-1eace1dee195)
+- [NIST NVD - CVE-2026-10026](https://nvd.nist.gov/vuln/detail/CVE-2026-10026)
+- [CWE-94](https://cwe.mitre.org/data/definitions/94.html)
 
 ---
 
-### Vulnerability 3: Medium Severity
+### Vulnerability 3: Medium
 
-- **CVE ID:** CVE-2026-56045
-- **Date Published:** June 26, 2026
-- **CVSS Version 3.1 Score:** 7.1
-- **Severity:** High
-
-The above vulnerability does not meet the Medium severity requirement, so the following vulnerability is selected instead.
-
-- **CVE ID:** CVE-2026-104313
+- **CVE ID:** CVE-2026-92826
 - **Date Published:** October 3, 2026
-- **CVSS Version 3.1 Score:** 6.1
+- **CVSS Version:** 3.1
+- **CVSS Score:** 6.1
 - **Severity:** Medium
-- **Company:** WPClever
-- **Affected Product:** WPC Estimated Delivery Date for WooCommerce
-- **Affected Versions:** 4.0.1 and earlier
+- **Vendor:** nosilver4u
+- **Product:** EWWW Image Optimizer
+- **Affected Versions:** 8.7.7 and earlier
 - **CWE ID:** CWE-79
 - **CWE Name:** Improper Neutralization of Input During Web Page Generation (Cross-site Scripting)
 
 #### CVE Description
 
-The plugin contains a reflected cross-site scripting vulnerability because certain user inputs are not properly validated or safely displayed.
+The EWWW Image Optimizer plugin for WordPress has a reflected cross-site scripting vulnerability that could allow harmful scripts to run in a user's browser under certain conditions.
 
 #### Impact on the CIA Triad
 
@@ -249,73 +239,50 @@ The plugin contains a reflected cross-site scripting vulnerability because certa
 
 #### Product Description
 
-WPC Estimated Delivery Date is a WordPress plugin used with WooCommerce to provide customers with estimated delivery dates when purchasing products online.
+EWWW Image Optimizer is a WordPress plugin that reduces the size of images to help websites load faster.
 
 #### Simple Explanation
 
-The plugin does not properly handle certain information provided by users. An attacker could take advantage of this weakness by tricking a user into interacting with harmful website content. This could allow unauthorized scripts to run in the user's browser.
+The plugin does not properly check some of the information it receives. An attacker could potentially trick someone into clicking a harmful link, which could cause an unwanted script to run in their browser.
 
-If the fitness center decided to sell merchandise or fitness equipment through an online store, this type of vulnerability could put customers and employees at risk.
+Although this vulnerability has a lower severity score than the other two, it could still put users' information at risk.
 
-#### Detection and Mitigation Techniques
+#### Detection and Mitigation
 
-- Review the installed plugin version.
-- Update to a corrected version when available.
-- Disable the plugin if no security update is available.
-- Monitor website activity for suspicious behavior.
-- Educate employees about the risks of suspicious links.
-- Implement proper input validation and output escaping.
+- Check whether the website uses an affected version of the plugin.
+- Install a security update when available.
+- Disable the plugin if a fix is not available.
+- Monitor the website for suspicious activity.
+- Avoid clicking suspicious links.
 
 #### Sources
 
-- [NIST NVD - CVE-2026-104313](https://nvd.nist.gov/vuln/detail/CVE-2026-104313)
+- [NIST NVD - CVE-2026-92826](https://nvd.nist.gov/vuln/detail/CVE-2026-92826)
 - [CWE-79](https://cwe.mitre.org/data/definitions/79.html)
 
 ### Vulnerability Comparison
 
-| CVE ID | Company or Developer | CVSS Score | Severity | Confidentiality | Integrity | Availability |
-|---|---|---|---|---|---|---|
-| CVE-2026-76486 | Cisco | 9.8 | Critical | High | High | High |
-| CVE-2026-13425 | code4life | 7.2 | High | Low | Low | None |
-| CVE-2026-104313 | WPClever | 6.1 | Medium | Low | Low | None |
+| CVE ID | CVSS Score | Severity |
+|---|---|---|
+| CVE-2026-76486 | 9.8 | Critical |
+| CVE-2026-10026 | 7.2 | High |
+| CVE-2026-92826 | 6.1 | Medium |
 
-These vulnerabilities demonstrate that different weaknesses can have different impacts on confidentiality, integrity, and availability. The critical vulnerability would be my highest priority because it could affect all three areas of the CIA Triad. However, medium and high severity vulnerabilities should not be ignored because they can still expose sensitive information and create security risks.
+After looking at these three vulnerabilities, I noticed that not all vulnerabilities affect the CIA Triad in the same way. Some can affect all three protections, while others may only affect confidentiality or integrity. Even though a vulnerability may have a lower severity score, I still think it is important for businesses to address it.
 
 ---
 
 ## Task 4: Vulnerability Disclosures
 
-### Why might a vendor take time before making a vulnerability public?
+I think one of the main reasons a vendor might wait before making a vulnerability public is because they need time to figure out how to fix it. If they immediately announce the vulnerability without having a solution, attackers may take advantage of it before customers have a chance to protect themselves. The vendor also needs time to test the solution and make sure it does not cause additional problems.
 
-I believe vendors may take time before publicly disclosing a vulnerability because they need an opportunity to investigate the issue and develop a solution. If a vulnerability is announced before a security update is available, attackers may take advantage of it before customers have a way to protect themselves. Vendors also need time to test their updates to make sure that fixing one problem does not create another.
+In my opinion, a reasonable amount of time would be between 30 and 90 days, depending on how serious the vulnerability is. If the vulnerability is critical or is already being used by attackers, I think the company should respond much sooner.
 
-### What is a reasonable amount of time?
+If a vendor refuses to fix a vulnerability or ignores the researcher, I believe the researcher should have the option to make the information public. However, they should first give the company a warning and try to work with a cybersecurity organization. I do not think it would be responsible to immediately release information that could help someone attack the company's customers.
 
-In my opinion, a reasonable amount of time would generally be between 30 and 90 days, depending on the severity and complexity of the vulnerability. Critical vulnerabilities should be addressed more quickly because they could cause significant damage to organizations and their customers. Less severe vulnerabilities may allow vendors more time to develop and test a solution.
+I also think bug bounty programs are a good idea because they encourage people to report vulnerabilities instead of using them for harmful purposes. These programs allow researchers to receive money or recognition for finding security issues while helping companies improve their security.
 
-### Should a researcher publicly disclose a vulnerability without the vendor's permission?
-
-I believe security researchers should first attempt to communicate privately with the vendor and provide a reasonable amount of time to address the vulnerability. However, if the vendor ignores the issue or refuses to take action, I think the researcher should consider coordinated public disclosure.
-
-The researcher should notify the vendor before releasing the information and consider working with a trusted cybersecurity organization. Public disclosure should focus on informing users about the risk and how they can protect themselves rather than providing unnecessary details that could help attackers.
-
-### Responsible and Coordinated Vulnerability Disclosure
-
-Responsible vulnerability disclosure involves security researchers privately reporting vulnerabilities to vendors and working with them to address the issue before making the information public.
-
-Coordinated vulnerability disclosure is important because it allows researchers, vendors, and other organizations to communicate and work together to reduce security risks.
-
-I believe this approach benefits both businesses and customers because it gives vendors an opportunity to fix vulnerabilities while also ensuring that customers are eventually informed about potential risks.
-
-### Bug Bounty Programs
-
-Bug bounty programs encourage security researchers to identify and responsibly report vulnerabilities in an organization's systems. Researchers may receive financial rewards or recognition for discovering valid security weaknesses while following the organization's testing rules.
-
-I think bug bounty programs are beneficial because they encourage ethical hacking and give organizations an opportunity to identify vulnerabilities before malicious attackers discover them. They can also help businesses improve their security without relying entirely on their internal security teams.
-
-### Overall Viewpoint
-
-Overall, I believe vulnerability disclosure should focus on protecting users rather than protecting a company's reputation. Vendors should take responsibility for addressing security weaknesses, and researchers should follow ethical practices when reporting them. Communication between both parties is important because releasing information too early or waiting too long can put customers and organizations at risk.
+Overall, I think companies and researchers should work together because their main priority should be protecting the people who use the product.
 
 ### Sources
 
@@ -326,63 +293,36 @@ Overall, I believe vulnerability disclosure should focus on protecting users rat
 
 ## Task 5: OWASP Top 10 Vulnerabilities
 
-### What is OWASP?
-
-OWASP stands for the Open Worldwide Application Security Project. It is a nonprofit organization that provides resources, tools, and information to help individuals and organizations improve software and application security.
-
-### What is the purpose of the OWASP Top 10?
-
-The OWASP Top 10 identifies ten major categories of security risks affecting web applications. Its purpose is to educate developers, businesses, and cybersecurity professionals about important security weaknesses and encourage them to develop more secure applications.
+OWASP stands for the Open Worldwide Application Security Project. The purpose of the OWASP Top 10 is to bring awareness to ten major security risks found in web applications.
 
 ### OWASP Top 10 (2025)
 
-| Rank | Security Risk | Description |
+| Rank | Vulnerability Category | Description |
 |---|---|---|
-| A01 | Broken Access Control | Users can access information or functions that they should not have permission to access. |
-| A02 | Security Misconfiguration | Applications or systems contain incorrect or insecure security settings. |
-| A03 | Software Supply Chain Failures | Security weaknesses are introduced through software dependencies, third-party components, or development processes. |
-| A04 | Cryptographic Failures | Sensitive information is exposed because of missing or ineffective encryption. |
-| A05 | Injection | Untrusted input is incorrectly interpreted as commands or instructions. |
-| A06 | Insecure Design | Security weaknesses exist because protection was not properly considered during application design. |
-| A07 | Authentication Failures | Weaknesses in login or identity verification allow unauthorized access. |
-| A08 | Software or Data Integrity Failures | Software or data is trusted without properly verifying that it has not been altered. |
-| A09 | Security Logging and Alerting Failures | Suspicious activity is not properly recorded, detected, or reported. |
-| A10 | Mishandling of Exceptional Conditions | Applications fail to securely handle unexpected errors or unusual situations. |
+| A01 | Broken Access Control | Users can access information they should not have permission to see. |
+| A02 | Security Misconfiguration | A system or application has insecure settings. |
+| A03 | Software Supply Chain Failures | Security issues come from software components or the development process. |
+| A04 | Cryptographic Failures | Sensitive information is not properly protected by encryption. |
+| A05 | Injection | Harmful input is incorrectly processed by an application. |
+| A06 | Insecure Design | Security was not properly considered when designing an application. |
+| A07 | Authentication Failures | Weak login systems allow unauthorized access. |
+| A08 | Software or Data Integrity Failures | Software or data is trusted without checking whether it has been changed. |
+| A09 | Security Logging and Alerting Failures | Suspicious activity is not properly recorded or reported. |
+| A10 | Mishandling of Exceptional Conditions | An application does not safely handle unexpected errors or situations. |
 
-### Why is the OWASP Top 10 important for web application developers and security professionals?
+### Why is the OWASP Top 10 Important?
 
-In my opinion, the OWASP Top 10 is important because it helps developers understand security risks before creating and releasing web applications. Developers can use it as a guide to identify weaknesses in their code and make better decisions regarding authentication, encryption, and access control.
+I think the OWASP Top 10 is important because it gives developers an idea of what security problems they should look out for when creating a web application. Instead of waiting until something goes wrong, developers can use this list to consider security throughout the development process.
 
-For cybersecurity professionals, the OWASP Top 10 provides a starting point for evaluating applications and identifying areas that require additional security testing. It also helps organizations prioritize vulnerabilities that could have serious consequences for their customers and business operations.
+It is also helpful for cybersecurity professionals because it gives them a starting point when testing applications for vulnerabilities. While the list does not cover every possible security issue, it helps professionals understand which risks they should pay attention to.
 
-### Connection to My Fitness Center Project
+For my fitness center project, broken access control, authentication failures, and cryptographic failures stood out to me the most. If the fitness center had a website where members could view their accounts, it would be important to make sure that members could not access each other's information. It would also be important to protect their login and payment information.
 
-The OWASP Top 10 is relevant to my fitness center project because the business relies on systems that store membership information, process payments, and manage access to the facility.
-
-For example:
-
-- **Broken Access Control:** A member should not be able to access another member's personal information or employee-only functions.
-- **Cryptographic Failures:** Membership and payment information should be encrypted to protect sensitive data.
-- **Authentication Failures:** Employees should use strong passwords and multifactor authentication when available.
-- **Security Misconfiguration:** The staff and guest networks should be properly separated, and administrative access should be restricted.
-- **Security Logging and Alerting Failures:** Suspicious login attempts and unauthorized access should be recorded and reported.
-
-By understanding these risks, the fitness center can make better security decisions and reduce the likelihood of unauthorized access, data breaches, and interruptions to daily operations.
-
-### Overall Viewpoint
-
-I believe the OWASP Top 10 is a useful resource because it makes application security easier to understand and provides organizations with a starting point for improving their security practices. Although following the OWASP Top 10 does not guarantee that an application will be completely secure, it can help developers and cybersecurity professionals prevent many common security problems.
+Overall, I think the OWASP Top 10 is a helpful resource for both developers and cybersecurity professionals because it can help prevent security problems before they become more serious.
 
 ### Sources
 
 - [OWASP Top 10](https://owasp.org/www-project-top-ten/)
 - [OWASP Top 10: 2025 Edition](https://top10.owasp.org/)
 
----
-
-## Conclusion
-
-This tutorial helped me understand how cybersecurity vulnerabilities and different threat sources can affect an organization's network. By applying the CIA Triad to my fitness center project, I was able to identify important assets and determine why they need protection.
-
-Researching CVEs also helped me understand how vulnerabilities are classified based on their severity and potential impact. Additionally, learning about responsible vulnerability disclosure and the OWASP Top 10 demonstrated the importance of identifying and addressing security weaknesses before they cause serious problems.
 
