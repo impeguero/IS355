@@ -63,7 +63,7 @@ Install-Module WiFiTools -Scope CurrentUser
 PowerShell then displayed a warning about installing
 the module from an untrusted repository called PSGallery.
 
-![PowerShell Repository Warning](images/Tut6Task1Install.png)
+![PowerShell Repository Warning](images/TutTask1Install.png)
 
 After experiencing these difficulties, I decided to
 use the alternative Mac method provided in the tutorial
