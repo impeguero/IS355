@@ -1,16 +1,36 @@
-# Table of Contents
 
-- [Week 1: Computer Systems & Applications](images/Getcomputerinfo.png)
-- [Week 2: Computer Networks](Week2.md)
-- [Week 3: Network Technologies](Week3.md)
-- [Week 4: Internetworking](Week4.md)
-- [Week 5: Internet Applications](Week5.md)
-- [Week 6:Wireless Networks and Security](Week6.md)
-- [Week 7: Cloud Computing](Week7.md)
-- [Week 8: Attacks & Vulnerabilities](Week8.md)
-- [Week 9: Cyber Security Management](Week9.md)
-- [Week 10: Cyber Security Controls](Week10.md)
-- [Week 11: Managing IT Services](Week11.md)
-- [Week 12: Careers in Networking & Cyber Security](Week12.md)
+# IS355: Networking and Cybersecurity
+
+**Name:** Isabel Peguero  
+
+## Introduction
+
+This repository contains my weekly journal entries
+for IS355. Throughout the semester, I learned about
+computer networks, cybersecurity, cloud computing,
+and different ways to protect information and
+network systems.
+
+This journal includes my tutorial activities,
+screenshots, research, and reflections from each week.
 
 
+
+## Table of Contents
+
+[View Full Table of Contents](./TOC.md)
+
+## Semester Reflection
+
+Throughout this course, I gained a better understanding
+of how computer networks operate and why cybersecurity
+is important. Before taking this class, I did not realize
+how many different factors went into designing and
+protecting a network.
+
+I especially enjoyed working on my fitness center
+project because it allowed me to apply what I learned
+throughout the semester to a real-world business
+scenario. Although some of the tutorials were
+challenging, they helped me become more comfortable
+with networking and cybersecurity concepts.
