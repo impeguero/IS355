@@ -170,23 +170,6 @@ I think AI can be a useful tool in cybersecurity because it can help make certai
 I believe it is important to understand how to use AI responsibly instead of depending on it to complete every task. Having my own understanding of cybersecurity concepts will help me recognize when information provided by AI may be incorrect or misleading.
 
 
-## Task 3: Finalize GitHub Journal
-
-The purpose of this task is to review my GitHub journal and organize the work completed throughout the semester.
-
-### Final Journal Checklist
-
-- [ ] Review all weekly tutorial activities.
-- [ ] Make sure each tutorial has a clear title.
-- [ ] Include relevant screenshots and results.
-- [ ] Check that all code and commands are formatted correctly.
-- [ ] Include explanations of the activities.
-- [ ] Include weekly reflections.
-- [ ] Upload the NIST NICE self-assessment spreadsheet.
-- [ ] Review the cybersecurity toolkit.
-- [ ] Check that all file links work.
-- [ ] Review the network design project.
-- [ ] Commit all final changes to GitHub.
 
 ### Overall Course Reflection
 
