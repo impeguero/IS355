@@ -111,9 +111,9 @@ The first ARP packet is packet 11.
 
 There is no footer or padding shown in this captured packet.
 
-![ARP Packet Diagram](Week7-ARP.png)
+![ARP Packet Diagram](ARPPacketDiagram.drawio)
 
-[Original Draw.io File](Week7-ARP.png)
+[Original Draw.io File](ARPPacketDiagram.drawio)
 
 #### E. First Two ICMP Packets
 
@@ -143,9 +143,9 @@ The first ICMP packet is packet 34.
 
 The Ethernet frame contains the IP packet, which contains the ICMP message and its data.
 
-![ICMP Packet Diagram](Week7-ICMP.png)
+![ICMP Packet Diagram](ICMPPacketDiagram.drawio)
 
-[Original Draw.io File](Week7-ICMP.png)
+[Original Draw.io File](ICMPPacketDiagram.drawio)
 
 ---
 
