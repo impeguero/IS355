@@ -12,6 +12,8 @@
 - [Week 10: Cyber Security Controls](Week10.md)
 - [Week 11: Managing IT Services](Week11.md)
 - [Week 12: Careers in Networking & Cyber Security](Week12.md)
+- [Final Project: Fitness Center Network Design](https://github.com/impeguero/IS355-GroupProject.git)
+
 
 ---
 
