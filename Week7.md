@@ -75,7 +75,7 @@ The three main devices involved in the ARP and ping activity are:
 
 These devices are communicating on the same local network.
 
-![Network Diagram](images/NetworkDiagram.drawio)
+![Network Diagram](images/NetworkDiagram.png)
 
 #### C. Purpose of ARP Packets
 
@@ -109,7 +109,7 @@ The first ARP packet is packet 11.
 
 There is no footer or padding shown in this captured packet.
 
-![ARP Packet Diagram](ARPPacketDiagram.drawio)
+![ARP Packet Diagram](images/ARPPacketDiagram.png)
 
 
 #### E. First Two ICMP Packets
@@ -140,7 +140,7 @@ The first ICMP packet is packet 34.
 
 The Ethernet frame contains the IP packet, which contains the ICMP message and its data.
 
-![ICMP Packet Diagram](ICMPPacketDiagram.drawio)
+![ICMP Packet Diagram](images/ICMPPacketDiagram.png)
 
 
 ---
