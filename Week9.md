@@ -179,3 +179,12 @@ Before completing this task, I mainly thought of assets as physical equipment, s
 
 I also realized how much the different assets depend on each other. For example, if the membership server stops working, employees may have trouble checking in members or accessing class bookings. This is why it is important to consider all types of assets when designing a secure network.
 
+## Task 4: Conduct a Risk Analysis
+
+I completed the risk assessment spreadsheet for my
+fitness center project by identifying assets, threats,
+and vulnerabilities. I also ranked the vulnerabilities
+based on their likelihood and impact.
+
+The completed spreadsheet will be included in my
+final project submission.
